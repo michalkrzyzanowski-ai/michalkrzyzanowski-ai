@@ -8,7 +8,7 @@ I help organizations change how they make decisions and run their operations wit
 - **Data strategy and governance.** I start with a decision the business needs to make and trace it back to the data it depends on. We agree who owns that data, what quality it needs to meet and which gaps to fix first.
 - **Adoption and delivery.** I work with the people who run the process to redesign the workflow, decide where human review belongs and put the pilot into production. We name an owner and agree how the team will track whether the change is helping.
 
-I’ve spent 19+ years working in data and AI. I built a Data & AI center that grew to 220+ specialists across 10 countries. Today I also design and build production AI systems on AWS in regulated pharma.
+I’ve spent 20 years working in data and AI. I built a Data & AI center that grew to 220+ specialists across 10 countries. Today I also design and build production AI systems on AWS in regulated pharma.
 
 [Visit my consulting website](https://michalkrzyzanowski.com) · [Explore my services](https://michalkrzyzanowski.com/services)
 
